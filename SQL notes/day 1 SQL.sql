@@ -1,0 +1,13 @@
+create database irfanbasha;
+use irfanbasha;
+show databases;
+create table IB (Empid int,roll char(20),flowCount int,BranchAddress char(20));
+select *from IB;
+insert into IB value (104348,"network engineer",22,"chennai"),(104345,"DNA",23,"chennai"),(104873,"THD",22,"ayanavaram");
+desc IB;
+alter table IB add salary int;
+alter table IB modify roll char(10);
+alter table IB rename column salary to empname;
+alter table IB  drop column empname;
+show tables;
+truncate table IB;

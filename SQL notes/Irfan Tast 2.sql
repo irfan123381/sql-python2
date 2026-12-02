@@ -1,0 +1,10 @@
+create database CompanyData;
+use CompanyData;
+create table Employees(Employee_ID int, Employee_Name varchar(50), Department varchar(30), Salary decimal(10,2), City varchar(30));
+insert into Employees values (1, "prasana", "IT", 52000, "Chennai"), (2, "velu", "support", 35000, "thousand light "),(3, "rajesh", "IT", 25000, "spencer"),(4, "kevin", "Finance", 38000, "Bangalore"),(5, "Arun", "HR", 30000, "Coimbatore"),(6, "ramya", "IT", 50000, "Chennai");
+select *from Employees;
+update Employees set Salary=45000 where Employee_name = 'arun';
+update Employees set Department = 'Finance' where Employee_ID = 5;
+delete From Employees where Employee_ID =5;
+select *from Employees where Salary >= 40000;
+Select *from Employees Where Department = 'IT';
